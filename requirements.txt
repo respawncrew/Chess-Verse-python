@@ -1,0 +1,12 @@
+# Pygame application and analytics dashboard.
+pygame>=2.5.0
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Optional online chess services and MySQL persistence.
+requests>=2.31.0
+mysql-connector-python>=8.0.0
+
+# Chess rules, FEN handling, and UCI engine integration.
+python-chess>=1.999

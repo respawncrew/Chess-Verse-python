@@ -1,0 +1,5 @@
+white_player,black_player,winner,total_moves,duration_mins,accuracy,opening,mode,reason,timestamp
+Player 1,Player 2,White,59,2.25,91.4,King's Gambit,CPU vs Player,Completed,2026-10-16 20:37:53
+Player 1,Player 2,White,27,1.98,91.4,King's Gambit,CPU vs Player,Completed,2026-10-16 21:37:56
+Player 1,Player 2,White,19,1.1,91.4,King's Gambit,CPU vs Player,Completed,2026-10-16 21:44:22
+Player 1,DeepSeek GM,Black (Checkmate),52,2.89,91.4,Reti Opening,CPU vs Player,Checkmate,2026-12-28 17:08:59
